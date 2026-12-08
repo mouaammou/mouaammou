@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Mouad Ouaammou 👋</h1>
-<h3 align="center">Software Engineer · AI Tooling / MCP / TypeScript / Postgres</h3>
+<h3 align="center">I fix and secure AI-built apps · Supabase · Next.js · RLS · Stripe</h3>
 
 <p align="center">
 <a href="https://software-developer-c43u.vercel.app/">🌐 Portfolio</a> •
@@ -17,12 +17,27 @@
 
 ## 🚀 About Me
 
-I'm a software engineer building **AI tooling and agent systems** on top of solid backend and data foundations. Remote and async-friendly.
+**Built your app with Lovable, Bolt, v0, Cursor or Replit, and now it breaks in production?**
 
-- Design multi-step agents with LLM tool use, structured outputs and error recovery
-- Build MCP servers that give agents safe, typed interfaces to third-party tools
-- Ship full-stack products with TypeScript, Next.js, Python and PostgreSQL
-- Own architecture end to end: design notes, CI/CD and automated deployments
+I help non-technical founders and small teams finish the last 20%: the part where an app looks done but isn't safe or reliable enough for real users.
+
+**What usually goes wrong:**
+- 🔐 **Supabase auth issues**: login/signup loops, lost sessions, broken OAuth and password reset
+- 🛡️ **Missing or wrong RLS policies** that leave user data exposed
+- 🗄️ **Database schema and query errors** that get worse as the app grows
+- 💳 **Stripe payments and webhooks** that fail without any error
+- ⚙️ **Edge functions and API integrations** that work locally but not in production
+- 🚢 **Deployment problems** on Vercel or Netlify
+
+**How I work:**
+1. **Security & code audit (fixed price)**: I review the codebase, database, RLS policies and auth flow, then send you a clear report of security risks and bugs, ranked by priority.
+2. **Fix & stabilization sprint**: I repair auth, write and test RLS policies for each user role, clean up the schema, connect payments, and ship the app to production with CI/CD.
+3. **Monthly retainer (optional)**: maintenance, new features, and AI features (LLM integrations, agents, MCP).
+
+**Proof:**
+- A production school platform on Next.js, Supabase and PostgreSQL, with 3 user roles and role-based access
+- Security training in the OWASP Top 10 (SQL injection, XSS, broken authentication)
+- Currently building AI agents and an MCP server for an AI product
 
 <br/>
 
@@ -81,4 +96,4 @@ Arabic (native) · English (fluent) · French
 
 ## 📫 Let's Connect
 
-🟢 Open to AI tooling, MCP and full-stack opportunities — remote and async-friendly.
+🟢 **Stuck at the last 20%?** [Book an audit](mailto:mouadouaammou@gmail.com?subject=App%20audit) — remote and async-friendly.
