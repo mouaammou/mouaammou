@@ -2,7 +2,7 @@
 <h3 align="center">I fix and secure AI-built apps · Supabase · Next.js · RLS · Stripe</h3>
 
 <p align="center">
-<a href="https://software-developer-c43u.vercel.app/">🌐 Portfolio</a> •
+<a href="https://mouad-ouaammou.vercel.app/">🌐 Portfolio</a> •
 <a href="https://www.linkedin.com/in/mouad-ouaammou-36a7b8175/">💼 LinkedIn</a> •
 <a href="mailto:mouadouaammou@gmail.com">✉️ Email</a>
 </p>
